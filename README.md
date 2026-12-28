@@ -27,6 +27,14 @@ Gosto de coisa simples, bonita e que funciona de verdade — do diretório curad
   <img src="assets/footer.svg" alt="Hey, thanks for stopping by! Bora criar alguma coisa?" width="100%">
 </p>
 
+### `05` / Contributions
+
+<p align="center">
+  <img src="assets/contributions.svg" alt="Quest log de contribuições open source — first quest loading" width="100%">
+</p>
+
+<!-- card template: ícone pixel · nome do projeto · tipo de contribuição · link do PR -->
+
 <p align="center">
   <a href="https://x.com/danilopog">X · @danilopog</a> &nbsp;·&nbsp;
   <a href="https://instagram.com/eudanilovn">Instagram · @eudanilovn</a> &nbsp;·&nbsp;
