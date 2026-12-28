@@ -1,0 +1,34 @@
+<p align="center">
+  <img src="assets/hero.svg" alt="Danilo — More creator than coder. Futebol, ferramentas e design." width="100%">
+</p>
+
+### `01` / About
+
+Crio ferramentas, apps e experiências em volta de **futebol, design e tecnologia**.
+Gosto de coisa simples, bonita e que funciona de verdade — do diretório curado ao app no bolso.
+
+> More creator than coder.
+
+### `02` / Right now
+
+<p align="center">
+  <img src="assets/now.svg" alt="Criando ferramentas, olho de scout e design que funciona" width="100%">
+</p>
+
+### `03` / Stats
+
+<p align="center">
+  <img src="assets/stats.svg" alt="Criatividade 92, Futebol 95, Design 85, Ferramentas 88, Código 70" width="100%">
+</p>
+
+### `04` / Let's talk
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Hey, thanks for stopping by! Bora criar alguma coisa?" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://x.com/danilopog">X · @danilopog</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/eudanilovn">Instagram · @eudanilovn</a> &nbsp;·&nbsp;
+  <a href="https://corner-vbfgv.vercel.app">Portfólio</a>
+</p>

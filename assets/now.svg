@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190">
+<rect width="880" height="190" fill="#0b0f14"/>
+<g><rect x="8" y="20" width="272" height="150" fill="#11161d" stroke="#232b36"/>
+<rect x="8" y="20" width="272" height="5" fill="#3fb950"/>
+<text x="28" y="58" font-family="monospace" font-size="11" fill="#3fb950" letter-spacing="2">QUEST ATIVA</text>
+<text x="28" y="92" font-family="monospace" font-size="17" font-weight="bold" fill="#e6edf3">Criando ferramentas</text>
+<text x="28" y="120" font-family="monospace" font-size="12.5" fill="#8b98a5">diretórios, apps e utilidades</text></g>
+<g><rect x="304" y="20" width="272" height="150" fill="#11161d" stroke="#232b36"/>
+<rect x="304" y="20" width="272" height="5" fill="#d29922"/>
+<text x="324" y="58" font-family="monospace" font-size="11" fill="#d29922" letter-spacing="2">QUEST ATIVA</text>
+<text x="324" y="92" font-family="monospace" font-size="17" font-weight="bold" fill="#e6edf3">Olho de scout</text>
+<text x="324" y="120" font-family="monospace" font-size="12.5" fill="#8b98a5">jovens jogadores e análise</text></g>
+<g><rect x="600" y="20" width="272" height="150" fill="#11161d" stroke="#232b36"/>
+<rect x="600" y="20" width="272" height="5" fill="#39c5cf"/>
+<text x="620" y="58" font-family="monospace" font-size="11" fill="#39c5cf" letter-spacing="2">QUEST ATIVA</text>
+<text x="620" y="92" font-family="monospace" font-size="17" font-weight="bold" fill="#e6edf3">Design que funciona</text>
+<text x="620" y="120" font-family="monospace" font-size="12.5" fill="#8b98a5">interfaces limpas e diretas</text></g>
+</svg>
