@@ -2,6 +2,14 @@
   <img src="assets/hero.svg" alt="Danilo — More creator than coder. Futebol, ferramentas e design." width="100%">
 </p>
 
+<p align="center">
+  <img src="https://ghchart.rshah.org/danilopog" alt="Grade de contribuições do Danilo no último ano" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=danilopog&theme=dark&hide_border=true&background=0B0F14&border=232B36&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" alt="Sequência de contribuições do Danilo">
+</p>
+
 ### `01` / About
 
 Crio ferramentas, apps e experiências em volta de **futebol, design e tecnologia**.
